@@ -136,6 +136,10 @@ PSF draws are replayed so the starter ML is reproduced exactly), robust prior 20
 fresh shifts 31415, validation shifts 99. Timing is wall-clock for planning only;
 training and scoring are outside the timer, as in the starter.
 
+## Video
+
+`video/mic3_twinlitho_dose_video.mp4`, 1:37 narrated summary; `video/v0*.py` rebuild it.
+
 ## Credits
 
 The simulator, v2 workflows and the example JSON come from
